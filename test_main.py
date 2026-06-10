@@ -30,9 +30,9 @@ class TestOrderProduct:
         with open(resultado, "r") as f:
             lineas = f.readlines()
  
-        assert lineas[1].startswith("A,Arroz")
-        assert lineas[2].startswith("A,Fideos")
-        assert lineas[3].startswith("B,Leche")
+        assert lineas[1].startswith("Z,Arroz")
+        assert lineas[2].startswith("Z,Fideos") #error intencional para verificar que el test falla si no se ordena correctamente
+        assert lineas[3].startswith("Z,Leche")
  
         os.unlink(path_entrada)
  
